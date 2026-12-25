@@ -1,5 +1,3 @@
-# Interactive veterinary labs
+# Moved
 
-Two interactive virtual labs, physiology and protozoology, prepared by Dr. Hebah Abu Omar. Arabic and English.
-
-Image sources and licences are in `credits.html`.
+The interactive veterinary labs are now at https://dr-hebah-vetlabs.github.io. This page only forwards visitors there.
